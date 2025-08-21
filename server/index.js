@@ -4,6 +4,7 @@ import router from './route.js'
 
 const app = express()
 
+app.use(express.json())
 const PORT = 3000
 
 
